@@ -73,7 +73,7 @@ def main():
     try:
         x0 = float(input("Masukkan tebakan awal ke-1 (x0): "))
         x1 = float(input("Masukkan tebakan awal ke-2 (x1): "))
-        tol_input = input("Masukkan batas toleransi (Tekan Enter untuk default 1e-6): ")
+        tol_input = input("Masukkan batas toleransi: ")
         tol = float(tol_input) if tol_input.strip() else 1e-6
     except ValueError:
         print("Error: Input harus berupa angka.")
